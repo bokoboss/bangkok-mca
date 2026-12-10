@@ -1,0 +1,13 @@
+# Local source data and environments
+*.osm.pbf
+*.pbf
+*.zip
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.DS_Store
+Thumbs.db
